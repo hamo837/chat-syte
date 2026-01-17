@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">💬 شات ويب احترافي</div>
+
+    <div id="messages" class="chat-messages"></div>
+
+    <div class="chat-input">
+        <input type="text" id="username" placeholder="اسمك">
+        <input type="text" id="message" placeholder="اكتب رسالة">
+        <input type="file" id="file">
+        <button onclick="sendMessage()">إرسال</button>
+    </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
